@@ -52,17 +52,17 @@ pip install -r requirements.txt
 ### Step 4: Run the Application
 
 streamlit run app.py
+
 ## Screenshots
 
 ### Chatbot Interface
-chatbot_home.png
+![Chatbot](chatbot_home.png)
 
 ### Answer Example
-answer_demo.png
+![Answer Example](answer_demo.png)
 
 ### Unknown Question Example
-unknown_question.png
-
+![Unknown Question](unknown_question.png)
 ## How It Works
 
 1. The chatbot loads FAQ data from a CSV file.
