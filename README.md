@@ -55,13 +55,13 @@ streamlit run app.py
 ## Screenshots
 
 ### Chatbot Interface
-![Chatbot](screenshots/chatbot_home.png)
+chatbot_home.png
 
 ### Answer Example
-![Answer Example](screenshots/answer_demo.png)
+answer_demo.png
 
 ### Unknown Question Example
-![Unknown Question](screenshots/unknown_question.png)
+unknown_question.png
 
 ## How It Works
 
