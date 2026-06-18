@@ -52,6 +52,16 @@ pip install -r requirements.txt
 ### Step 4: Run the Application
 
 streamlit run app.py
+## Screenshots
+
+### Chatbot Interface
+![Chatbot](screenshots/chatbot_home.png)
+
+### Answer Example
+![Answer Example](screenshots/answer_demo.png)
+
+### Unknown Question Example
+![Unknown Question](screenshots/unknown_question.png)
 
 ## How It Works
 
